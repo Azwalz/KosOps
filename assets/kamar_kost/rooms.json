@@ -1,0 +1,16 @@
+[
+  {
+    "id": "r1",
+    "title": "Kamar Standard",
+    "description": "Kamar ukuran 3x3, kamar mandi luar, dekat fasilitas umum.",
+    "image": "assets/kamar_kost/room1.jpg",
+    "price": 450000
+  },
+  {
+    "id": "r2",
+    "title": "Kamar Deluxe",
+    "description": "Kamar dengan AC, kamar mandi dalam, balkon kecil.",
+    "image": "assets/kamar_kost/room2.jpg",
+    "price": 750000
+  }
+]
